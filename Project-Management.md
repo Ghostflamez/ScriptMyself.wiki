@@ -2,7 +2,7 @@
 
 - **方法论**：Agile
 - **当前 Sprint**：Sprint 0（无限期，需求工程分析）
-- **Backlog / 进度**：[GitHub Project 看板](https://github.com/Ghostflamez/ScriptMyself/projects)（唯一来源）
+- **Backlog / 进度**：[GitHub Project 看板](https://github.com/users/Ghostflamez/projects/1)（唯一来源；字段 `Status`：Todo / In Progress / Done，`Sprint`：Sprint 0）
 
 ## 工作流
 
