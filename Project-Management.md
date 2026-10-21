@@ -1,33 +1,33 @@
-# 项目管理
+# Project Management
 
-- **方法论**：Agile
-- **当前 Sprint**：Sprint 0（无限期，需求工程分析）
-- **Backlog / 进度**：[GitHub Project 看板](https://github.com/users/Ghostflamez/projects/1)（唯一来源；字段 `Status`：Todo / In Progress / Done，`Sprint`：Sprint 0）
+- **Methodology**: Agile
+- **Current sprint**: Sprint 0 (open-ended, requirements engineering)
+- **Backlog / progress**: [GitHub Project board](https://github.com/users/Ghostflamez/projects/1) (single source of truth; fields `Status`: Todo / In Progress / Done, `Sprint`: Sprint 0)
 
-## 工作流
+## Workflow
 
-1. 所有工作以 GitHub issue 为单位，使用 issue 模板（requirement / spike / docs / bug），标题与描述使用英文。
-2. 从 `main` 建分支：`<type>/<issue编号>-<slug>`（`type` ∈ `req`、`spike`、`docs`、`fix`、`chore`）。
-3. 处理期间的对话上下文记录在主仓库 `notes/issue-<编号>-<slug>.md`。
-4. Wiki 改动单独 commit / push，commit message 以 `#<issue编号>` 开头，并在 note 与 PR 中记录 commit 哈希。
-5. 开 PR（标题遵循 Conventional Commits，描述写 `Closes #<编号>`）。
-6. **merge 前**最后一个 commit：将 note 压缩并入 `AGENTS.md`，删除 note。
-7. merge 后 issue 自动关闭。
+1. All work is organized around GitHub issues, created from the issue templates (requirement / spike / docs / bug). Issues and PRs are written in English.
+2. Branch off `main` as `<type>/<issue>-<slug>` (`type` ∈ `req`, `spike`, `docs`, `fix`, `chore`).
+3. Conversation context for the issue is kept in `notes/issue-<number>-<slug>.md` in the main repository.
+4. Wiki changes are committed and pushed separately; the commit message starts with `#<issue>`, and the commit hash is recorded in the note and the PR.
+5. Open a PR (title follows Conventional Commits; description contains `Closes #<issue>`).
+6. **Before merging**, the last commit condenses the note into `AGENTS.md` and deletes the note.
+7. Merging the PR closes the issue automatically.
 
-## 标签
+## Labels
 
-| 标签 | 用途 |
+| Label | Purpose |
 | --- | --- |
-| `type:requirement` | 需求工程任务 |
-| `type:spike` | 限时调研 / 原型 |
-| `type:docs` | 文档改动 |
-| `type:bug` | 缺陷 |
-| `type:chore` | 工具、配置、维护 |
-| `sprint-0` | Sprint 0 范围内的 issue |
+| `type:requirement` | Requirements-engineering task |
+| `type:spike` | Time-boxed investigation / prototype |
+| `type:docs` | Documentation changes |
+| `type:bug` | Defect |
+| `type:chore` | Tooling, configuration, maintenance |
+| `sprint-0` | Issue in Sprint 0 scope |
 
-## 初始 Backlog 候选
+## Initial backlog candidates
 
-来自 README 原 roadmap，待转为 issue 并加入看板：
+Carried over from the original README roadmap; to be turned into issues and added to the board:
 
 - Define minimal DSL syntax (sequential, branching, parallel)
 - Implement interpreter (Python prototype)

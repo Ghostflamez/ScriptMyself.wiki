@@ -1,11 +1,11 @@
-# 需求工程
+# Requirements Engineering
 
-Sprint 0 的主要产出。按需求工程活动组织，各文档在对应 issue 中逐步建立。
+The main output of Sprint 0. Organized by requirements-engineering activity; each artifact is built up through its own issue.
 
-| 活动 | 预期产物 | 状态 |
+| Activity | Expected artifacts | Status |
 | --- | --- | --- |
-| 需求获取（Elicitation） | 干系人、用户画像、场景/痛点 | 未开始 |
-| 需求分析（Analysis） | 用户故事、用例、优先级 | 未开始 |
-| 需求规格（Specification） | 功能/非功能需求、DSL 语法规格 | 未开始 |
-| 需求验证（Validation） | 验收标准、评审记录 | 未开始 |
-| 术语表（Glossary） | 统一领域术语 | 未开始 |
+| Elicitation | Stakeholders, user personas, scenarios / pain points | Not started |
+| Analysis | User stories, use cases, prioritization | Not started |
+| Specification | Functional / non-functional requirements, DSL syntax specification | Not started |
+| Validation | Acceptance criteria, review records | Not started |
+| Glossary | Shared domain terminology | Not started |
